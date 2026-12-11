@@ -38,3 +38,7 @@ assert plan["status"] == "awaiting_approval"
 The regression suite includes four reference decisions (high, low, and the same medium-risk snapshot on either side of the renewal window), a corrupted plan and malformed inputs. It checks policy behavior. Model probabilities come from a synthetic population; real-world calibration requires labeled outcomes. The default path runs locally without a model provider.
 
 The intervention catalog and review rules build on John Data Lab's retention project. See LICENSE for its MIT notice.
+
+## About Astravenia
+
+This project is maintained in the [Astravenia GitHub organization](https://github.com/Astravenia). Learn more about Astravenia's AI education and open collaboration at [astravenia.com](https://astravenia.com/).
